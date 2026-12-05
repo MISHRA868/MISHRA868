@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm Prakash Mishra 👋
+Aspiring Software Developer
+I am a self-taught Computer Science learner passionate about programming and technology.
+🎓 Education
 
-<!--
-**MISHRA868/MISHRA868** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+12th Passed (2024)
+Stream: PCM
 
-Here are some ideas to get you started:
+💻 Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C
+C++
+Python
+HTML
+CSS
+
+🌱 Currently Learning
+
+JavaScript
+Data Structures and Algorithms
+
+🎯 My Goal
+To become a skilled Software Engineer and build useful technology products.
+📫 Connect With Me
+
+LinkedIn: My LinkedIn Profile
+
