@@ -27,8 +27,8 @@ LinkedIn: My LinkedIn Profile
 
 ## Connect with me
 
-- LinkedIn: https://www.linkedin.com/in/your-linkedin-id/
-- GitHub: https://github.com/your-usernamewww.linkedin.com/in/prakash-mishra-145b613b0
+- LinkedIn: [Prakash Mishra](https://www.linkedin.com/in/prakash-mishra-145b613b0/)
+- GitHub: [MISHRA868](https://github.com/MISHRA868)
 
 
 
